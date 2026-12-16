@@ -1,0 +1,17 @@
+{
+  "name": "VK Malligai Kadai - Department Store",
+  "short_name": "VK Malligai",
+  "description": "Billing, Stock Inventory, Credit Ledger & WhatsApp Automation for VK Malligai Kadai",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#183a30",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
